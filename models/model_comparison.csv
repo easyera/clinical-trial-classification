@@ -1,0 +1,4 @@
+Model,Accuracy,Macro F1
+Logistic Regression,0.9476,0.9395
+Linear SVM,0.9513,0.9435
+Naive Bayes,0.9059,0.8908

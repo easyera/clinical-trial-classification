@@ -1,0 +1,81 @@
+category,word,count
+anxiety,anxiety,14336
+anxiety,effect,4571
+anxiety,group,7303
+anxiety,health,4228
+anxiety,intervention,7055
+anxiety,pain,4525
+anxiety,participant,4320
+anxiety,patient,9891
+anxiety,study,13090
+anxiety,treatment,7045
+breast cancer,breast,26328
+breast cancer,cancer,28743
+breast cancer,cell,6074
+breast cancer,chemotherapy,6271
+breast cancer,patient,20326
+breast cancer,study,20057
+breast cancer,therapy,6940
+breast cancer,treatment,11537
+breast cancer,tumor,7694
+breast cancer,woman,5818
+chronic obstructive pulmonary disease,chronic,4313
+chronic obstructive pulmonary disease,copd,9058
+chronic obstructive pulmonary disease,disease,5058
+chronic obstructive pulmonary disease,effect,2125
+chronic obstructive pulmonary disease,lung,2644
+chronic obstructive pulmonary disease,obstructive,2689
+chronic obstructive pulmonary disease,patient,9971
+chronic obstructive pulmonary disease,pulmonary,4137
+chronic obstructive pulmonary disease,study,8232
+chronic obstructive pulmonary disease,treatment,3178
+covid-19,clinical,4031
+covid-19,cov,5906
+covid-19,covid,19076
+covid-19,disease,4625
+covid-19,infection,5088
+covid-19,patient,13295
+covid-19,sars,5777
+covid-19,study,12602
+covid-19,treatment,3945
+covid-19,vaccine,3544
+glaucoma,angle,868
+glaucoma,eye,1322
+glaucoma,glaucoma,3047
+glaucoma,intraocular,804
+glaucoma,iop,1091
+glaucoma,ocular,854
+glaucoma,patient,2181
+glaucoma,pressure,1148
+glaucoma,study,2276
+glaucoma,treatment,761
+rheumatoid arthritis,arthritis,3143
+rheumatoid arthritis,clinical,1319
+rheumatoid arthritis,disease,2566
+rheumatoid arthritis,evaluate,1153
+rheumatoid arthritis,patient,4774
+rheumatoid arthritis,rheumatoid,2726
+rheumatoid arthritis,safety,1457
+rheumatoid arthritis,study,4848
+rheumatoid arthritis,treatment,2280
+rheumatoid arthritis,week,1219
+sickle cell anemia,blood,1075
+sickle cell anemia,cell,2430
+sickle cell anemia,child,554
+sickle cell anemia,disease,1578
+sickle cell anemia,pain,752
+sickle cell anemia,patient,1637
+sickle cell anemia,scd,1228
+sickle cell anemia,sickle,1779
+sickle cell anemia,study,1750
+sickle cell anemia,treatment,556
+type 2 diabetes,blood,4891
+type 2 diabetes,control,4698
+type 2 diabetes,diabetes,15438
+type 2 diabetes,effect,4859
+type 2 diabetes,glucose,5435
+type 2 diabetes,insulin,6564
+type 2 diabetes,patient,11453
+type 2 diabetes,study,15053
+type 2 diabetes,treatment,4974
+type 2 diabetes,type,10939

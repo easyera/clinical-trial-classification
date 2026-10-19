@@ -1,28 +1,15 @@
-# Dataset and generated files (too large for GitHub)
-data/*.csv
-data/*.pkl
-data/*.png
+# Large data files (keep small EDA files)
+data/raw/
+data/cleaned/
+data/processed/
 
-# Python cache
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-.pytest_cache/
-
-# Virtual environment
-venv/
-env/
-.venv/
-
-# IDE
-.vscode/
-.idea/
-*.code-workspace
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Jupyter
 .ipynb_checkpoints/
-*.ipynb
+
+# Environment / IDE / OS
+venv/
+.venv/
+.vscode/
+.DS_Store
